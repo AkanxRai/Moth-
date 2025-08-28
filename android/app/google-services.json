@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "643758182687",
+    "project_id": "moth-bb7cb",
+    "storage_bucket": "moth-bb7cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:643758182687:android:12fcb83fb7cc399599202a",
+        "android_client_info": {
+          "package_name": "com.example.ui_clone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbgBh9k7X14MtudNcWfsE6gUW3WdH3OTw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
