@@ -1,6 +1,6 @@
-# ui_clone
+# Moth
 
-A new Flutter project.
+A banking app developed on flutter.
 
 ## Getting Started
 
